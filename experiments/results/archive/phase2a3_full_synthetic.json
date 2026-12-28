@@ -1,0 +1,581 @@
+{
+  "E2": {
+    "summary": {
+      "avg": 472.87,
+      "min": 385.33,
+      "J": 446.61,
+      "crash": 0,
+      "invalid": 0,
+      "nfz": 1,
+      "max_cpu_s": 0
+    },
+    "maps": {
+      "pub_01_valley_ops__T1-budget": {
+        "score": 475.6,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 65,
+        "sla": 84.3,
+        "eff": 77.59
+      },
+      "pub_01_valley_ops__T2-heavy": {
+        "score": 493.93,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 74,
+        "sla": 92.41,
+        "eff": 80.7
+      },
+      "pub_01_valley_ops__T3-1pad": {
+        "score": 492.92,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 76,
+        "sla": 87.5,
+        "eff": 78.38
+      },
+      "pub_01_valley_ops__T4-rotating": {
+        "score": 480.16,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 71,
+        "sla": 82.75,
+        "eff": 75.24
+      },
+      "pub_01_valley_ops__T8-wind": {
+        "score": 491.14,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 79,
+        "sla": 90.26,
+        "eff": 77.12
+      },
+      "pub_02_gale_corridor__T1-budget": {
+        "score": 475.68,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 72,
+        "sla": 81.75,
+        "eff": 82.92
+      },
+      "pub_02_gale_corridor__T2-heavy": {
+        "score": 465.37,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 78,
+        "sla": 77.64,
+        "eff": 79.81
+      },
+      "pub_02_gale_corridor__T3-1pad": {
+        "score": 518.39,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 85,
+        "sla": 98.02,
+        "eff": 82.87
+      },
+      "pub_02_gale_corridor__T4-rotating": {
+        "score": 487.49,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 74,
+        "sla": 89.94,
+        "eff": 76.93
+      },
+      "pub_02_gale_corridor__T8-wind": {
+        "score": 442.97,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 77,
+        "sla": 73.34,
+        "eff": 75.27
+      },
+      "pub_03_cold_chain_surge__T1-budget": {
+        "score": 468.96,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 80,
+        "sla": 73.74,
+        "eff": 87.3
+      },
+      "pub_03_cold_chain_surge__T2-heavy": {
+        "score": 508.09,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 92,
+        "sla": 83.79,
+        "eff": 88.52
+      },
+      "pub_03_cold_chain_surge__T3-1pad": {
+        "score": 526.67,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 94,
+        "sla": 96.04,
+        "eff": 83.33
+      },
+      "pub_03_cold_chain_surge__T4-rotating": {
+        "score": 459.73,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 81,
+        "sla": 73.87,
+        "eff": 81.21
+      },
+      "pub_03_cold_chain_surge__T8-wind": {
+        "score": 551.34,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 93,
+        "sla": 104.79,
+        "eff": 87.09
+      },
+      "pub_04_frontier_relay__T1-budget": {
+        "score": 419.18,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 48,
+        "sla": 67.79,
+        "eff": 79.93
+      },
+      "pub_04_frontier_relay__T2-heavy": {
+        "score": 428.72,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 52,
+        "sla": 72.89,
+        "eff": 81.86
+      },
+      "pub_04_frontier_relay__T3-1pad": {
+        "score": 416.3,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 50,
+        "sla": 66.05,
+        "eff": 77.22
+      },
+      "pub_04_frontier_relay__T4-rotating": {
+        "score": 469.49,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 1,
+        "deliv": 58,
+        "sla": 87.44,
+        "eff": 80.75
+      },
+      "pub_04_frontier_relay__T8-wind": {
+        "score": 385.33,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 49,
+        "sla": 56.6,
+        "eff": 74.51
+      }
+    }
+  },
+  "GuardPlan": {
+    "summary": {
+      "avg": 500.89,
+      "min": 427.55,
+      "J": 478.88,
+      "crash": 0,
+      "invalid": 0,
+      "nfz": 2,
+      "max_cpu_s": 0
+    },
+    "maps": {
+      "pub_01_valley_ops__T1-budget": {
+        "score": 507.94,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 72,
+        "sla": 91.69,
+        "eff": 84.59
+      },
+      "pub_01_valley_ops__T2-heavy": {
+        "score": 527.13,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 80,
+        "sla": 99.34,
+        "eff": 88.79
+      },
+      "pub_01_valley_ops__T3-1pad": {
+        "score": 510.94,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 81,
+        "sla": 90.54,
+        "eff": 84.52
+      },
+      "pub_01_valley_ops__T4-rotating": {
+        "score": 496.2,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 79,
+        "sla": 86.66,
+        "eff": 84.68
+      },
+      "pub_01_valley_ops__T8-wind": {
+        "score": 546.28,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 88,
+        "sla": 103.2,
+        "eff": 86.32
+      },
+      "pub_02_gale_corridor__T1-budget": {
+        "score": 477.44,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 73,
+        "sla": 82.47,
+        "eff": 84.41
+      },
+      "pub_02_gale_corridor__T2-heavy": {
+        "score": 496.77,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 87,
+        "sla": 82.05,
+        "eff": 88.61
+      },
+      "pub_02_gale_corridor__T3-1pad": {
+        "score": 537.26,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 86,
+        "sla": 104.5,
+        "eff": 84.08
+      },
+      "pub_02_gale_corridor__T4-rotating": {
+        "score": 512.71,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 79,
+        "sla": 95.44,
+        "eff": 81.66
+      },
+      "pub_02_gale_corridor__T8-wind": {
+        "score": 478.12,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 83,
+        "sla": 84.4,
+        "eff": 83.13
+      },
+      "pub_03_cold_chain_surge__T1-budget": {
+        "score": 468.96,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 80,
+        "sla": 73.74,
+        "eff": 87.3
+      },
+      "pub_03_cold_chain_surge__T2-heavy": {
+        "score": 539.63,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 93,
+        "sla": 99.08,
+        "eff": 89.52
+      },
+      "pub_03_cold_chain_surge__T3-1pad": {
+        "score": 528.21,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 95,
+        "sla": 96.04,
+        "eff": 84.19
+      },
+      "pub_03_cold_chain_surge__T4-rotating": {
+        "score": 486.69,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 83,
+        "sla": 83.88,
+        "eff": 83.2
+      },
+      "pub_03_cold_chain_surge__T8-wind": {
+        "score": 552.42,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 96,
+        "sla": 103.91,
+        "eff": 88.55
+      },
+      "pub_04_frontier_relay__T1-budget": {
+        "score": 472.37,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 59,
+        "sla": 82.74,
+        "eff": 91.62
+      },
+      "pub_04_frontier_relay__T2-heavy": {
+        "score": 469.92,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 1,
+        "deliv": 61,
+        "sla": 86.07,
+        "eff": 90.47
+      },
+      "pub_04_frontier_relay__T3-1pad": {
+        "score": 492.96,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 60,
+        "sla": 89.71,
+        "eff": 88.58
+      },
+      "pub_04_frontier_relay__T4-rotating": {
+        "score": 488.2,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 1,
+        "deliv": 65,
+        "sla": 89.16,
+        "eff": 87.16
+      },
+      "pub_04_frontier_relay__T8-wind": {
+        "score": 427.55,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 56,
+        "sla": 68.1,
+        "eff": 83.07
+      }
+    }
+  },
+  "CandidateFix": {
+    "summary": {
+      "avg": 500.89,
+      "min": 427.55,
+      "J": 478.88,
+      "crash": 0,
+      "invalid": 0,
+      "nfz": 2,
+      "max_cpu_s": 0
+    },
+    "maps": {
+      "pub_01_valley_ops__T1-budget": {
+        "score": 507.94,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 72,
+        "sla": 91.69,
+        "eff": 84.59
+      },
+      "pub_01_valley_ops__T2-heavy": {
+        "score": 527.13,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 80,
+        "sla": 99.34,
+        "eff": 88.79
+      },
+      "pub_01_valley_ops__T3-1pad": {
+        "score": 510.94,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 81,
+        "sla": 90.54,
+        "eff": 84.52
+      },
+      "pub_01_valley_ops__T4-rotating": {
+        "score": 496.2,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 79,
+        "sla": 86.66,
+        "eff": 84.68
+      },
+      "pub_01_valley_ops__T8-wind": {
+        "score": 546.28,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 88,
+        "sla": 103.2,
+        "eff": 86.32
+      },
+      "pub_02_gale_corridor__T1-budget": {
+        "score": 477.44,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 73,
+        "sla": 82.47,
+        "eff": 84.41
+      },
+      "pub_02_gale_corridor__T2-heavy": {
+        "score": 496.77,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 87,
+        "sla": 82.05,
+        "eff": 88.61
+      },
+      "pub_02_gale_corridor__T3-1pad": {
+        "score": 537.26,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 86,
+        "sla": 104.5,
+        "eff": 84.08
+      },
+      "pub_02_gale_corridor__T4-rotating": {
+        "score": 512.71,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 79,
+        "sla": 95.44,
+        "eff": 81.66
+      },
+      "pub_02_gale_corridor__T8-wind": {
+        "score": 478.12,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 83,
+        "sla": 84.4,
+        "eff": 83.13
+      },
+      "pub_03_cold_chain_surge__T1-budget": {
+        "score": 468.96,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 80,
+        "sla": 73.74,
+        "eff": 87.3
+      },
+      "pub_03_cold_chain_surge__T2-heavy": {
+        "score": 539.63,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 93,
+        "sla": 99.08,
+        "eff": 89.52
+      },
+      "pub_03_cold_chain_surge__T3-1pad": {
+        "score": 528.21,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 95,
+        "sla": 96.04,
+        "eff": 84.19
+      },
+      "pub_03_cold_chain_surge__T4-rotating": {
+        "score": 486.69,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 83,
+        "sla": 83.88,
+        "eff": 83.2
+      },
+      "pub_03_cold_chain_surge__T8-wind": {
+        "score": 552.42,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 96,
+        "sla": 103.91,
+        "eff": 88.55
+      },
+      "pub_04_frontier_relay__T1-budget": {
+        "score": 472.37,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 59,
+        "sla": 82.74,
+        "eff": 91.62
+      },
+      "pub_04_frontier_relay__T2-heavy": {
+        "score": 469.92,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 1,
+        "deliv": 61,
+        "sla": 86.07,
+        "eff": 90.47
+      },
+      "pub_04_frontier_relay__T3-1pad": {
+        "score": 492.96,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 60,
+        "sla": 89.71,
+        "eff": 88.58
+      },
+      "pub_04_frontier_relay__T4-rotating": {
+        "score": 488.2,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 1,
+        "deliv": 65,
+        "sla": 89.16,
+        "eff": 87.16
+      },
+      "pub_04_frontier_relay__T8-wind": {
+        "score": 427.55,
+        "crash": 0,
+        "invalid": 0,
+        "nfz": 0,
+        "deliv": 56,
+        "sla": 68.1,
+        "eff": 83.07
+      }
+    }
+  }
+}

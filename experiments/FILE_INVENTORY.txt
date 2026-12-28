@@ -1,0 +1,26 @@
+ACTIVE
+  baseline_bot.py
+  e2_bot.py
+  candidate_guardplan.py
+  candidate_nfz.py
+  harness.py
+
+ARCHIVE
+  archive/safety_bot_initial.py
+  archive/candidate_margin.py
+  archive/candidate_fix.py
+
+DIAGNOSTICS
+  diagnostics/phase2a3_legacy.py
+  diagnostics/reproduce.py
+
+RESULTS
+  results/public/candidate_nfz_public.json
+  results/stress/candidate_nfz_stress.json
+  results/stress/e2_stress_compare.json
+  results/stress/guardplan_stress_compare.json
+  results/archive/recorded_main.json
+  results/archive/phase2a2_audit_REPORT.md
+  results/archive/phase2a3_*.json
+
+The files are grouped for convenience. They have not all been independently revalidated in this packaging operation.

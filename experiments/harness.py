@@ -29,6 +29,7 @@ def cfg(**on):
 
 E1 = cfg(FEASIBILITY=True, EXPIRY_CHECK=True)
 E2 = dict(E1, POWERED_HUB=True)
+E2N = dict(E2, NFZ_REFUSE=True)
 E3 = dict(E2, NEED_CHARGE=True)
 E4 = dict(E3, NFZ_REFUSE=True)
 EXPERIMENTS = {
@@ -39,6 +40,7 @@ EXPERIMENTS = {
     "E2-alone": cfg(POWERED_HUB=True),  # starter + powered hubs only
     "E2": E2,
     "E3": E3,
+    "E2N": E2N,
     "E4": E4,
 }
 
