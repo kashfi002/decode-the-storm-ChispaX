@@ -1,0 +1,546 @@
+{
+ "A1 block, detour exists | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A1 block, detour exists | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A1 block, detour exists | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A1 block, detour exists | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A2 huge wall | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A2 huge wall | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A2 huge wall | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A2 huge wall | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A3 temporary (8 ticks) | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A3 temporary (8 ticks) | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A3 temporary (8 ticks) | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "A3 temporary (8 ticks) | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "B1 inside | v1": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B1 inside | strict": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B1 inside | detour": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B1 inside | full": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B2 overlap inside | v1": {
+  "hits": 5,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B2 overlap inside | strict": {
+  "hits": 5,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B2 overlap inside | detour": {
+  "hits": 5,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B2 overlap inside | full": {
+  "hits": 5,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B3 inside, side wind | v1": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B3 inside, side wind | strict": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B3 inside, side wind | detour": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "B3 inside, side wind | full": {
+  "hits": 4,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "C1 ends this tick | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 38.3,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "nfz_wait,to_charge,charge,no_trip"
+ },
+ "C1 ends this tick | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 38.3,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "nfz_wait,to_charge,charge,no_trip"
+ },
+ "C1 ends this tick | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 38.3,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "nfz_wait,to_charge,charge,no_trip"
+ },
+ "C1 ends this tick | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 38.3,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "nfz_wait,to_charge,charge,no_trip"
+ },
+ "C2 starts next tick | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "C2 starts next tick | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "C2 starts next tick | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "C2 starts next tick | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "D1 low batt + block | v1": {
+  "hits": 2,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "D1 low batt + block | strict": {
+  "hits": 2,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "D1 low batt + block | detour": {
+  "hits": 2,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "D1 low batt + block | full": {
+  "hits": 2,
+  "crash": 1,
+  "batt": 0.0,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "guard_lost"
+ },
+ "D2 wind + block | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 59.1,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "D2 wind + block | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 59.1,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "D2 wind + block | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 59.1,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "D2 wind + block | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 59.1,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_charge,charge,no_trip,load_STAN"
+ },
+ "E1 cargo, block | v1": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 17.8,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,to_charge"
+ },
+ "E1 cargo, block | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,to_charge,charge_loaded"
+ },
+ "E1 cargo, block | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 42.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_detour,deliver"
+ },
+ "E1 cargo, block | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 42.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_detour,deliver"
+ },
+ "E2 cargo, tight expiry | v1": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 28.6,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,seek_H2"
+ },
+ "E2 cargo, tight expiry | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 26.6,
+  "delivered": 0,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,to_charge,seek_H3"
+ },
+ "E2 cargo, tight expiry | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 25.4,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_detour,deliver"
+ },
+ "E2 cargo, tight expiry | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 25.4,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_detour,deliver"
+ },
+ "E3 cargo, inside | v1": {
+  "hits": 6,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,no_trip"
+ },
+ "E3 cargo, inside | strict": {
+  "hits": 6,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,no_trip"
+ },
+ "E3 cargo, inside | detour": {
+  "hits": 6,
+  "crash": 0,
+  "batt": 48.7,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,no_trip"
+ },
+ "E3 cargo, inside | full": {
+  "hits": 3,
+  "crash": 0,
+  "batt": 29.3,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "nfz_exit,nfz_wait,nfz_detour,to_drop"
+ },
+ "E4 cargo, overlap | v1": {
+  "hits": 7,
+  "crash": 0,
+  "batt": 31.9,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,charge"
+ },
+ "E4 cargo, overlap | strict": {
+  "hits": 7,
+  "crash": 0,
+  "batt": 31.9,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,charge"
+ },
+ "E4 cargo, overlap | detour": {
+  "hits": 7,
+  "crash": 0,
+  "batt": 31.9,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,charge"
+ },
+ "E4 cargo, overlap | full": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 56.9,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "nfz_exit,nfz_wait,nfz_detour,to_drop"
+ },
+ "E5 cargo, ends tick 5 | v1": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,seek_H2"
+ },
+ "E5 cargo, ends tick 5 | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,seek_H2"
+ },
+ "E5 cargo, ends tick 5 | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,seek_H2"
+ },
+ "E5 cargo, ends tick 5 | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 27.6,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,seek_H2"
+ },
+ "E6 cargo, starts t=2 | v1": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 39.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,seek_H2"
+ },
+ "E6 cargo, starts t=2 | strict": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 39.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,seek_H2"
+ },
+ "E6 cargo, starts t=2 | detour": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 39.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,deliver,to_charge,seek_H2"
+ },
+ "E6 cargo, starts t=2 | full": {
+  "hits": 3,
+  "crash": 0,
+  "batt": 20.2,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_exit,nfz_wait,nfz_detour"
+ },
+ "E7 cargo, storm+block | v1": {
+  "hits": 4,
+  "crash": 0,
+  "batt": 47.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,deliver,seek_H2"
+ },
+ "E7 cargo, storm+block | strict": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 32.0,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_divert,deliver"
+ },
+ "E7 cargo, storm+block | detour": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 31.9,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_detour,deliver"
+ },
+ "E7 cargo, storm+block | full": {
+  "hits": 0,
+  "crash": 0,
+  "batt": 31.9,
+  "delivered": 1,
+  "invalid": 0,
+  "labels": "to_drop,nfz_wait,nfz_detour,deliver"
+ }
+}

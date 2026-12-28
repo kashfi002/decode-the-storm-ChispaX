@@ -1,0 +1,2291 @@
+{
+ "A1 block, detour exists|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.045689935
+ },
+ "A1 block, detour exists|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04741937900000001
+ },
+ "A1 block, detour exists|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05366188800000002
+ },
+ "A2 huge wall|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06280139499999998
+ },
+ "A2 huge wall|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.060242741000000044
+ },
+ "A2 huge wall|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.08338758799999996
+ },
+ "A3 temporary (8 ticks)|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.03841376200000007
+ },
+ "A3 temporary (8 ticks)|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.03817573399999996
+ },
+ "A3 temporary (8 ticks)|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.040225302999999935
+ },
+ "B1 inside|E2": {
+  "hits": 4,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.005838096999999931
+ },
+ "B1 inside|v2": {
+  "hits": 4,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.008130342000000068
+ },
+ "B1 inside|v3": {
+  "hits": 4,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.018118262999999968
+ },
+ "B2 overlap inside|E2": {
+  "hits": 5,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.006056441999999995
+ },
+ "B2 overlap inside|v2": {
+  "hits": 5,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.007418460999999987
+ },
+ "B2 overlap inside|v3": {
+  "hits": 5,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.01813110200000001
+ },
+ "B3 inside, side wind|E2": {
+  "hits": 4,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.005820786999999994
+ },
+ "B3 inside, side wind|v2": {
+  "hits": 4,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.009468538000000026
+ },
+ "B3 inside, side wind|v3": {
+  "hits": 4,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.023620054999999973
+ },
+ "C1 ends this tick|E2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05207101599999997
+ },
+ "C1 ends this tick|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.054892785000000055
+ },
+ "C1 ends this tick|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05338131200000007
+ },
+ "C2 starts next tick|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05973936400000013
+ },
+ "C2 starts next tick|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06035641800000002
+ },
+ "C2 starts next tick|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05366079899999998
+ },
+ "D1 low batt + block|E2": {
+  "hits": 2,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.003723840000000145
+ },
+ "D1 low batt + block|v2": {
+  "hits": 2,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.005194927000000016
+ },
+ "D1 low batt + block|v3": {
+  "hits": 2,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.004082883000000148
+ },
+ "D2 wind + block|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05039992000000004
+ },
+ "D2 wind + block|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05659542299999987
+ },
+ "D2 wind + block|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06222517999999999
+ },
+ "E1 cargo, block|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05864160800000007
+ },
+ "E1 cargo, block|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06318040000000003
+ },
+ "E1 cargo, block|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06342358300000006
+ },
+ "E2 cargo, tight expiry|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.049269160000000145
+ },
+ "E2 cargo, tight expiry|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05793676400000014
+ },
+ "E2 cargo, tight expiry|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06540776999999998
+ },
+ "E3 cargo, inside|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04956137499999991
+ },
+ "E3 cargo, inside|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.051214061999999894
+ },
+ "E3 cargo, inside|v3": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05787555700000002
+ },
+ "E4 cargo, overlap|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0789824290000003
+ },
+ "E4 cargo, overlap|v2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.09662709199999986
+ },
+ "E4 cargo, overlap|v3": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.09911155100000002
+ },
+ "E5 cargo, ends tick 5|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05459717500000005
+ },
+ "E5 cargo, ends tick 5|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.056967016000000203
+ },
+ "E5 cargo, ends tick 5|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06363610000000008
+ },
+ "E6 cargo, starts t=2|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06726902599999995
+ },
+ "E6 cargo, starts t=2|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07218250900000012
+ },
+ "E6 cargo, starts t=2|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.08447788500000009
+ },
+ "E7 cargo, storm+block|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06852916899999961
+ },
+ "E7 cargo, storm+block|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.050699872000000035
+ },
+ "E7 cargo, storm+block|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06279512899999995
+ },
+ "t=1 empty wind=(0, 0) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0460273550000001
+ },
+ "t=1 empty wind=(0, 0) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.048823689000000225
+ },
+ "t=1 empty wind=(0, 0) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0725222040000002
+ },
+ "t=1 empty wind=(4, 4) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.07238703400000013
+ },
+ "t=1 empty wind=(4, 4) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05741813000000029
+ },
+ "t=1 empty wind=(4, 4) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.052644587000000076
+ },
+ "t=1 empty wind=(-5, 5) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04734793200000009
+ },
+ "t=1 empty wind=(-5, 5) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06818795499999997
+ },
+ "t=1 empty wind=(-5, 5) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06011203700000012
+ },
+ "t=1 light wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04902443699999992
+ },
+ "t=1 light wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05164724900000017
+ },
+ "t=1 light wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05560179200000004
+ },
+ "t=1 light wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04596405600000031
+ },
+ "t=1 light wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04930680100000018
+ },
+ "t=1 light wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06193328499999984
+ },
+ "t=1 light wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04816449800000022
+ },
+ "t=1 light wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04861243200000054
+ },
+ "t=1 light wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05808773099999964
+ },
+ "t=1 light wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04461110499999954
+ },
+ "t=1 light wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05102731299999963
+ },
+ "t=1 light wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0659977379999992
+ },
+ "t=1 light wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.049453813999999596
+ },
+ "t=1 light wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04942139799999978
+ },
+ "t=1 light wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07139846600000066
+ },
+ "t=1 light wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04674669300000023
+ },
+ "t=1 light wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.052566123000000076
+ },
+ "t=1 light wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07170680699999998
+ },
+ "t=1 light wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04609691100000024
+ },
+ "t=1 light wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06899373500000028
+ },
+ "t=1 light wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.08248440699999993
+ },
+ "t=1 light wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0472386759999992
+ },
+ "t=1 light wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06445922500000023
+ },
+ "t=1 light wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.09195098599999962
+ },
+ "t=1 light wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07617142600000015
+ },
+ "t=1 light wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.09037494599999985
+ },
+ "t=1 light wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.09424859999999935
+ },
+ "t=1 heavy wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07084048100000029
+ },
+ "t=1 heavy wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06696724599999992
+ },
+ "t=1 heavy wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07907228799999988
+ },
+ "t=1 heavy wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05865232900000006
+ },
+ "t=1 heavy wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05070018300000001
+ },
+ "t=1 heavy wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06388053199999977
+ },
+ "t=1 heavy wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05148844300000022
+ },
+ "t=1 heavy wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0533262109999999
+ },
+ "t=1 heavy wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06226347000000043
+ },
+ "t=1 heavy wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.051889748999999874
+ },
+ "t=1 heavy wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.062091560999999906
+ },
+ "t=1 heavy wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05904903499999925
+ },
+ "t=1 heavy wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04429150900000067
+ },
+ "t=1 heavy wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04920259299999952
+ },
+ "t=1 heavy wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06263937599999991
+ },
+ "t=1 heavy wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.046530879000000525
+ },
+ "t=1 heavy wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04853075400000062
+ },
+ "t=1 heavy wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.059922520000000645
+ },
+ "t=1 heavy wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04512572299999995
+ },
+ "t=1 heavy wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05104088600000001
+ },
+ "t=1 heavy wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05666425699999955
+ },
+ "t=1 heavy wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04677573100000032
+ },
+ "t=1 heavy wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04990337700000058
+ },
+ "t=1 heavy wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0653058470000003
+ },
+ "t=1 heavy wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04500804799999969
+ },
+ "t=1 heavy wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.050073198999999846
+ },
+ "t=1 heavy wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05764173699999997
+ },
+ "t=2 empty wind=(0, 0) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04745424900000028
+ },
+ "t=2 empty wind=(0, 0) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.048632357999999876
+ },
+ "t=2 empty wind=(0, 0) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05507110900000001
+ },
+ "t=2 empty wind=(4, 4) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.048386369999999346
+ },
+ "t=2 empty wind=(4, 4) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05126733100000003
+ },
+ "t=2 empty wind=(4, 4) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05565370900000044
+ },
+ "t=2 empty wind=(-5, 5) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05012164600000002
+ },
+ "t=2 empty wind=(-5, 5) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.08582544500000022
+ },
+ "t=2 empty wind=(-5, 5) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.07875668099999977
+ },
+ "t=2 light wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04658683200000002
+ },
+ "t=2 light wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05570956599999999
+ },
+ "t=2 light wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0585196339999996
+ },
+ "t=2 light wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05028187599999967
+ },
+ "t=2 light wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05037446899999942
+ },
+ "t=2 light wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06115882400000139
+ },
+ "t=2 light wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04545849900000043
+ },
+ "t=2 light wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04888729299999994
+ },
+ "t=2 light wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.061834516000001116
+ },
+ "t=2 light wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05173402299999985
+ },
+ "t=2 light wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.053730741999999054
+ },
+ "t=2 light wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0715192050000013
+ },
+ "t=2 light wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04666823500000028
+ },
+ "t=2 light wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04906717200000088
+ },
+ "t=2 light wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06844604600000004
+ },
+ "t=2 light wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.049164958000000425
+ },
+ "t=2 light wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05122678300000061
+ },
+ "t=2 light wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06259095899999956
+ },
+ "t=2 light wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04678661700000042
+ },
+ "t=2 light wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05365490099999981
+ },
+ "t=2 light wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05926979100000018
+ },
+ "t=2 light wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.046954298999999367
+ },
+ "t=2 light wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05328173100000022
+ },
+ "t=2 light wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06309939600000014
+ },
+ "t=2 light wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.044282339999998754
+ },
+ "t=2 light wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.051127980000000406
+ },
+ "t=2 light wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06447580300000055
+ },
+ "t=2 heavy wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.051928225999999356
+ },
+ "t=2 heavy wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05391038199999976
+ },
+ "t=2 heavy wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07286771400000092
+ },
+ "t=2 heavy wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.052233632000000085
+ },
+ "t=2 heavy wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05702391200000001
+ },
+ "t=2 heavy wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06849191099999885
+ },
+ "t=2 heavy wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05293782000000036
+ },
+ "t=2 heavy wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05360005000000001
+ },
+ "t=2 heavy wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05988160200000081
+ },
+ "t=2 heavy wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04833747400000021
+ },
+ "t=2 heavy wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05021578600000076
+ },
+ "t=2 heavy wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06489430100000071
+ },
+ "t=2 heavy wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04699025200000051
+ },
+ "t=2 heavy wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05097271899999889
+ },
+ "t=2 heavy wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.07012622100000065
+ },
+ "t=2 heavy wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05263329799999994
+ },
+ "t=2 heavy wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0651917140000009
+ },
+ "t=2 heavy wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0681401630000007
+ },
+ "t=2 heavy wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04850055600000047
+ },
+ "t=2 heavy wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05681507499999938
+ },
+ "t=2 heavy wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06064690000000006
+ },
+ "t=2 heavy wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04809800299999978
+ },
+ "t=2 heavy wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.052258650999998935
+ },
+ "t=2 heavy wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0621740399999986
+ },
+ "t=2 heavy wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 5,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04810235200000079
+ },
+ "t=2 heavy wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.049104489000001195
+ },
+ "t=2 heavy wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05850330600000042
+ },
+ "t=3 empty wind=(0, 0) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.045337828999999275
+ },
+ "t=3 empty wind=(0, 0) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04758558300000004
+ },
+ "t=3 empty wind=(0, 0) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05438135900000063
+ },
+ "t=3 empty wind=(4, 4) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0468246299999997
+ },
+ "t=3 empty wind=(4, 4) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04799865899999922
+ },
+ "t=3 empty wind=(4, 4) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0542659909999994
+ },
+ "t=3 empty wind=(-5, 5) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04821547899999956
+ },
+ "t=3 empty wind=(-5, 5) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04845040400000045
+ },
+ "t=3 empty wind=(-5, 5) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05467846600000037
+ },
+ "t=3 light wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04532044599999985
+ },
+ "t=3 light wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04754723599999977
+ },
+ "t=3 light wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.055685645000000505
+ },
+ "t=3 light wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04541322300000061
+ },
+ "t=3 light wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0488209150000003
+ },
+ "t=3 light wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06108093199999942
+ },
+ "t=3 light wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04810951099999983
+ },
+ "t=3 light wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05274848599999871
+ },
+ "t=3 light wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0641936439999995
+ },
+ "t=3 light wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.054119570000001005
+ },
+ "t=3 light wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.057048841000000294
+ },
+ "t=3 light wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07087116299999963
+ },
+ "t=3 light wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.047252241000000694
+ },
+ "t=3 light wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0649749540000002
+ },
+ "t=3 light wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.08548217299999905
+ },
+ "t=3 light wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05000861999999984
+ },
+ "t=3 light wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05289042599999938
+ },
+ "t=3 light wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07137568999999999
+ },
+ "t=3 light wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.053187683000000874
+ },
+ "t=3 light wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.051306069000000676
+ },
+ "t=3 light wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06358593899999931
+ },
+ "t=3 light wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04865290000000044
+ },
+ "t=3 light wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05195297300000057
+ },
+ "t=3 light wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06445463300000043
+ },
+ "t=3 light wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04625886700000059
+ },
+ "t=3 light wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05124552100000024
+ },
+ "t=3 light wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06328833599999939
+ },
+ "t=3 heavy wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04979647100000051
+ },
+ "t=3 heavy wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0704855060000007
+ },
+ "t=3 heavy wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.08659872800000024
+ },
+ "t=3 heavy wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04825257399999927
+ },
+ "t=3 heavy wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05181887599999868
+ },
+ "t=3 heavy wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06409134799999983
+ },
+ "t=3 heavy wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04792730899999853
+ },
+ "t=3 heavy wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.048624942000000004
+ },
+ "t=3 heavy wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.061939444000000066
+ },
+ "t=3 heavy wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04862050400000051
+ },
+ "t=3 heavy wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05226944499999853
+ },
+ "t=3 heavy wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07015675899999962
+ },
+ "t=3 heavy wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04452902399999914
+ },
+ "t=3 heavy wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.054041594999999276
+ },
+ "t=3 heavy wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.08135706500000062
+ },
+ "t=3 heavy wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0470852009999998
+ },
+ "t=3 heavy wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04985661699999966
+ },
+ "t=3 heavy wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06061092500000065
+ },
+ "t=3 heavy wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04559625499999953
+ },
+ "t=3 heavy wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05602343600000026
+ },
+ "t=3 heavy wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.07188742599999998
+ },
+ "t=3 heavy wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 7,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04833022300000067
+ },
+ "t=3 heavy wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.06189538499999969
+ },
+ "t=3 heavy wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06335866199999884
+ },
+ "t=3 heavy wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04462090799999885
+ },
+ "t=3 heavy wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04647426800000076
+ },
+ "t=3 heavy wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05522175900000015
+ },
+ "t=5 empty wind=(0, 0) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04638155100000141
+ },
+ "t=5 empty wind=(0, 0) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.048502251000000385
+ },
+ "t=5 empty wind=(0, 0) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0534612379999988
+ },
+ "t=5 empty wind=(4, 4) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04545910699999922
+ },
+ "t=5 empty wind=(4, 4) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04773223599999987
+ },
+ "t=5 empty wind=(4, 4) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.053901033999999015
+ },
+ "t=5 empty wind=(-5, 5) batt=35 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0480998330000002
+ },
+ "t=5 empty wind=(-5, 5) batt=35 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.04962658100000006
+ },
+ "t=5 empty wind=(-5, 5) batt=35 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.05461771600000098
+ },
+ "t=5 light wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.047333726999999826
+ },
+ "t=5 light wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.049539246999998454
+ },
+ "t=5 light wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05435185199999992
+ },
+ "t=5 light wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04812074199999827
+ },
+ "t=5 light wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.049800631000000095
+ },
+ "t=5 light wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05477606299999849
+ },
+ "t=5 light wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04974440900000232
+ },
+ "t=5 light wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04999036799999956
+ },
+ "t=5 light wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.054322384999998974
+ },
+ "t=5 light wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.044649039999999474
+ },
+ "t=5 light wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04897029099999983
+ },
+ "t=5 light wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05648919599999758
+ },
+ "t=5 light wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0430897520000002
+ },
+ "t=5 light wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.045834436999999895
+ },
+ "t=5 light wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05206848900000338
+ },
+ "t=5 light wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.045850626000000005
+ },
+ "t=5 light wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04798253500000271
+ },
+ "t=5 light wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05681125999999992
+ },
+ "t=5 light wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04906481100000093
+ },
+ "t=5 light wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05111921600000002
+ },
+ "t=5 light wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05847032200000157
+ },
+ "t=5 light wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04447406699999945
+ },
+ "t=5 light wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.047827316999999425
+ },
+ "t=5 light wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05349022100000056
+ },
+ "t=5 light wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0495915310000008
+ },
+ "t=5 light wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05121406199999967
+ },
+ "t=5 light wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05588456699999966
+ },
+ "t=5 heavy wind=(0, 0) batt=999 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.050956694999999996
+ },
+ "t=5 heavy wind=(0, 0) batt=999 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.051753076000000675
+ },
+ "t=5 heavy wind=(0, 0) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.058959268999998926
+ },
+ "t=5 heavy wind=(0, 0) batt=45 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04701276000000121
+ },
+ "t=5 heavy wind=(0, 0) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.048056868999999836
+ },
+ "t=5 heavy wind=(0, 0) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0521552519999986
+ },
+ "t=5 heavy wind=(0, 0) batt=999 ttl=10|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04943003900000065
+ },
+ "t=5 heavy wind=(0, 0) batt=999 ttl=10|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06336171399999913
+ },
+ "t=5 heavy wind=(0, 0) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06168211800000023
+ },
+ "t=5 heavy wind=(4, 4) batt=999 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05371486300000328
+ },
+ "t=5 heavy wind=(4, 4) batt=999 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05183910599999919
+ },
+ "t=5 heavy wind=(4, 4) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.056475041000002335
+ },
+ "t=5 heavy wind=(4, 4) batt=45 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04707430699999904
+ },
+ "t=5 heavy wind=(4, 4) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05411767799999723
+ },
+ "t=5 heavy wind=(4, 4) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05506437400000053
+ },
+ "t=5 heavy wind=(4, 4) batt=999 ttl=10|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04810681299999686
+ },
+ "t=5 heavy wind=(4, 4) batt=999 ttl=10|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.050318057000001915
+ },
+ "t=5 heavy wind=(4, 4) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.0664500880000034
+ },
+ "t=5 heavy wind=(-5, 5) batt=999 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04883530700000094
+ },
+ "t=5 heavy wind=(-5, 5) batt=999 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05117200599999805
+ },
+ "t=5 heavy wind=(-5, 5) batt=999 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05651154899999966
+ },
+ "t=5 heavy wind=(-5, 5) batt=45 ttl=200|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.048297480999998754
+ },
+ "t=5 heavy wind=(-5, 5) batt=45 ttl=200|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05149845499999728
+ },
+ "t=5 heavy wind=(-5, 5) batt=45 ttl=200|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.053086618000001806
+ },
+ "t=5 heavy wind=(-5, 5) batt=999 ttl=10|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.04974093000000224
+ },
+ "t=5 heavy wind=(-5, 5) batt=999 ttl=10|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05229123100000166
+ },
+ "t=5 heavy wind=(-5, 5) batt=999 ttl=10|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06494302799999829
+ },
+ "t=1 light|E2": {
+  "hits": 6,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.056426195000000234
+ },
+ "t=1 light|v2": {
+  "hits": 1,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.055415766999999505
+ },
+ "t=1 light|v3": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.061195258999998
+ },
+ "t=2 light|E2": {
+  "hits": 4,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06805765799999719
+ },
+ "t=2 light|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06045408299999977
+ },
+ "t=2 light|v3": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06021678499999794
+ },
+ "t=3 light|E2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05530697100000026
+ },
+ "t=3 light|v2": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05431245099999771
+ },
+ "t=3 light|v3": {
+  "hits": 2,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05604817200000056
+ },
+ "t=5 light|E2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.06704772500000189
+ },
+ "t=5 light|v2": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.05247703299999884
+ },
+ "t=5 light|v3": {
+  "hits": 0,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 1,
+  "cpu": 0.061597776999999354
+ },
+ "SCOUT B1 inside|E2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.004689372000001413
+ },
+ "SCOUT B1 inside|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0057767670000004046
+ },
+ "SCOUT B1 inside|v3": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.006019531999999828
+ },
+ "SCOUT B2 overlap inside|E2": {
+  "hits": 5,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.001121703000002583
+ },
+ "SCOUT B2 overlap inside|v2": {
+  "hits": 5,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.004025046000002419
+ },
+ "SCOUT B2 overlap inside|v3": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.02345725600000037
+ },
+ "SCOUT B3 inside, side wind|E2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.005443185999997269
+ },
+ "SCOUT B3 inside, side wind|v2": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.005543043000002967
+ },
+ "SCOUT B3 inside, side wind|v3": {
+  "hits": 3,
+  "crash": 0,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.006927529999998683
+ },
+ "SCOUT D1 low batt + block|E2": {
+  "hits": 2,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0004256919999967579
+ },
+ "SCOUT D1 low batt + block|v2": {
+  "hits": 2,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.001722832000002228
+ },
+ "SCOUT D1 low batt + block|v3": {
+  "hits": 2,
+  "crash": 1,
+  "invalid": 0,
+  "deliv": 0,
+  "cpu": 0.0019727379999991967
+ }
+}
