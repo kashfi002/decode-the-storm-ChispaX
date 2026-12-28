@@ -175,7 +175,7 @@ class SkyFleetController:
     POWERED_HUB = True   # E2: choose charging and end hubs by power and pad load
     NEED_CHARGE = True   # E3: charge until a trip is feasible, not to a threshold
     NFZ_REFUSE = True    # E4: refuse moves and trips that would touch an active NFZ
-    RESERVE = 8.0        # battery that must remain at the end hub
+    RESERVE = 12.0       # battery that must remain at the end hub
     THRESHOLD = 40.0     # starter bot's charging threshold (used when NEED_CHARGE is off)
 
     def __init__(self, config: dict) -> None:
@@ -278,7 +278,7 @@ class SkyFleetController:
             payload += order["weight"]
             k += 1  # LOAD takes a tick
         ok, x, y, batt, k, hits, _ = world.fly(
-            spec, x, y, batt, payload, k, order["x"], order["y"], DELIVERY_RADIUS
+            spec, x, y, batt, payload, k, order["x"], order["y"], DELIVERY_RADIUS - 0.1
         )
         total_hits += hits
         if not ok or distance(x, y, order["x"], order["y"]) > DELIVERY_RADIUS:
@@ -404,7 +404,7 @@ class SkyFleetController:
         if drone["cargo"]:
             target = orders.get(drone["cargo"][0])
             if target:
-                if distance(dx, dy, target["x"], target["y"]) <= DELIVERY_RADIUS:
+                if distance(dx, dy, target["x"], target["y"]) <= DELIVERY_RADIUS - 0.1:
                     return {"type": "DELIVER", "drone_id": did, "order_id": target["id"],
                             "debug_label": "deliver"}
                 if not self.FEASIBILITY or self._trip(
